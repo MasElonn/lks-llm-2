@@ -3,7 +3,7 @@
   hosts: all
   become: true
   vars:
-    efs_ip: "fs-07cfca9b1c4f39e11.efs.us-east-1.amazonaws.com"
+    efs_ip: "fs-0265c8c0a8c8970d4.efs.us-east-1.amazonaws.com"
     share_path: "/share"
     llm_data: "/share/llm"
     llm_tmp: "/share/tmp"
